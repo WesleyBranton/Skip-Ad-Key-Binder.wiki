@@ -1,1 +1,1 @@
-Welcome to the Skip-Ad-Key-Binder wiki!
+Welcome to the Skip Ad Key Binder wiki!
